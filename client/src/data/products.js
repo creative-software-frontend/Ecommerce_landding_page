@@ -37,11 +37,11 @@ export const PRODUCTS = [
     price: 1500,
     oldPrice: 2950,
     images: [
+      '/images/ling-long/ling-long-1.png',
+      '/images/ling-long/ling-long-2.png',
+      '/images/ling-long/ling-long-3.png',
       '/Ling-Long Capsules.webp',
-      '/Ling-Long Capsules.webp',
-      '/Ling-Long Capsules.webp',
-      '/Ling-Long Capsules.webp',
-      '/Ling-Long Capsules.webp',
+      '/images/ling-long/ling-long-5.png',
     ],
   },
 ];

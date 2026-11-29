@@ -299,7 +299,7 @@ function ProductDetails() {
                     onClick={() => setSelectedImageIdx(idx)}
                     className={`rounded-xl overflow-hidden aspect-square bg-gray-50 transition-all cursor-pointer ${
                       isActive
-                        ? 'border-2 border-amber-500 ring-2 ring-amber-400/40'
+                        ? 'border-2 border-red-600 ring-2 ring-red-500/40'
                         : 'border border-gray-200 opacity-75 hover:opacity-100 hover:border-gray-300'
                     }`}
                   >

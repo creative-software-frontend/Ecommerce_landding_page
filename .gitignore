@@ -1,4 +1,18 @@
+# PDF design references
+*.pdf
+
+# Dependencies & build outputs
 node_modules/
 dist/
-build/
-config.bat
+dist-ssr/
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs & OS files
+logs/
+*.log
+*.local
+.DS_Store

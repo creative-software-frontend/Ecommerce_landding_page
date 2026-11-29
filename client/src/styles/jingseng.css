@@ -1,0 +1,755 @@
+/* JINGSENG PLUS Dark & Red Theme Styles (/products/jingseng-plus) */
+
+.jingseng-page {
+  background-color: #0a0907;
+  color: #ffffff;
+  font-family: var(--font-bengali);
+  min-height: 100vh;
+}
+
+/* Section 1: Dark & Red Hero */
+.j-hero-section {
+  background: radial-gradient(circle at 28% 36%, #241010 0%, #150b0b 52%, #0c0a08 100%);
+  padding: 46px 16px 56px;
+}
+
+.j-hero-container {
+  max-width: 840px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 400px 1fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.j-gallery-main-frame {
+  width: 100%;
+  height: 300px;
+  border-radius: 6px;
+  overflow: hidden;
+  background-color: #090705;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.55);
+}
+
+.j-gallery-thumbs-grid {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.j-gallery-thumbs-row {
+  display: flex;
+  justify-content: center;
+  gap: 9px;
+}
+
+.j-gallery-thumb-btn {
+  width: 66px;
+  height: 66px;
+  padding: 3px;
+  border-radius: 10px;
+  background-color: #14100b;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+  flex-shrink: 0;
+}
+
+.j-gallery-thumb-btn--active {
+  border: 2px solid #dc2626;
+  box-shadow: 0 0 10px rgba(220, 38, 38, 0.35);
+}
+
+.j-hero-highlights {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-top: 26px;
+}
+
+.j-hero-highlight-num {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #dc2626;
+  line-height: 1;
+}
+
+.j-hero-highlight-text {
+  font-size: 11px;
+  line-height: 1.35;
+  color: #d6d0c8;
+}
+
+/* Right Column: Hero Info */
+.j-product-info {
+  padding-top: 44px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.j-offer-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: rgba(220, 38, 38, 0.14);
+  border: 1px solid rgba(220, 38, 38, 0.4);
+  color: #e62e38;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 13px;
+  border-radius: 9999px;
+}
+
+.j-product-title {
+  margin: 16px 0 0;
+  font-size: 33px;
+  font-weight: 800;
+  line-height: 1.24;
+  color: #ffffff;
+}
+
+.j-product-desc {
+  margin: 14px 0 0;
+  font-size: 12.5px;
+  line-height: 1.6;
+  color: #b5ada3;
+}
+
+.j-trust-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.j-trust-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: 9999px;
+  padding: 6px 14px;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: #d6d0c8;
+}
+
+.j-price-cta-row {
+  width: 100%;
+  margin-top: 24px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.j-price-current {
+  font-size: 27px;
+  font-weight: 800;
+  color: #e62e38;
+  line-height: 1.1;
+}
+
+.j-price-old {
+  font-size: 13px;
+  color: #7c746a;
+  text-decoration: line-through;
+}
+
+.j-price-cod-note {
+  margin: 6px 0 0;
+  font-size: 11px;
+  color: #9c9489;
+}
+
+.j-cta-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.j-gold-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 172px;
+  height: 36px;
+  border: none;
+  border-radius: 9999px;
+  background-color: #dc2626;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.j-gold-btn:hover {
+  background-color: #b91c1c;
+}
+
+.j-call-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 172px;
+  height: 34px;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background-color: rgba(255, 255, 255, 0.02);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+  transition: border-color 0.15s ease;
+}
+
+.j-call-btn:hover {
+  border-color: rgba(220, 38, 38, 0.7);
+}
+
+/* Shared Headings & Underlines */
+.j-section-heading {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.3;
+  color: #ffffff;
+  text-align: center;
+}
+
+.j-section-heading--muted {
+  color: rgba(255, 255, 255, 0.5);
+}
+
+.j-section-subtitle {
+  margin: 8px auto 0;
+  font-size: 12px;
+  color: #8b8378;
+  text-align: center;
+}
+
+.j-heading-underline {
+  display: flex;
+  width: 72px;
+  height: 4px;
+  border-radius: 9999px;
+  overflow: hidden;
+  margin: 14px auto 0;
+}
+
+.j-heading-underline__left {
+  width: 50%;
+  background-color: #dc2626;
+}
+
+.j-heading-underline__right {
+  width: 50%;
+  background-color: rgba(255, 255, 255, 0.18);
+}
+
+/* Section 2: Why JINGSENG PLUS? */
+.j-why-section {
+  background-color: #0a0907;
+  min-height: 375px;
+  padding: 60px 16px;
+}
+
+/* Section 3: Special Offer */
+.j-special-offer-section {
+  background-color: #100b08;
+  padding: 66px 16px;
+}
+
+.j-special-offer-card {
+  max-width: 472px;
+  margin: 0 auto;
+  border-radius: 18px;
+  background-color: #16110b;
+  border: 1px solid rgba(220, 38, 38, 0.35);
+  padding: 30px 28px 34px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.j-offer-icon-circle {
+  width: 38px;
+  height: 38px;
+  border-radius: 9999px;
+  background-color: rgba(220, 38, 38, 0.16);
+  color: #e62e38;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.j-offer-heading {
+  margin: 16px 0 0;
+  font-size: 21px;
+  font-weight: 800;
+  color: #ffffff;
+}
+
+.j-offer-prices {
+  margin-top: 18px;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  gap: 28px;
+}
+
+.j-offer-price-col {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.j-offer-price-label {
+  font-size: 10.5px;
+  color: #8b8378;
+}
+
+.j-offer-price-label--gold {
+  color: #e62e38;
+}
+
+.j-offer-regular-val {
+  font-size: 15px;
+  color: #9c9489;
+  text-decoration: line-through;
+}
+
+.j-offer-sale-val {
+  font-size: 26px;
+  font-weight: 800;
+  color: #e62e38;
+  line-height: 1.05;
+}
+
+.j-stock-pill {
+  margin-top: 16px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 9999px;
+  padding: 5px 14px;
+  font-size: 11px;
+  color: #d6d0c8;
+}
+
+.j-offer-cta-btn {
+  margin-top: 22px;
+  width: 210px;
+  height: 42px;
+  border: none;
+  border-radius: 9999px;
+  background-color: #dc2626;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.j-offer-cta-btn:hover {
+  background-color: #b91c1c;
+}
+
+/* Section 4: Remaining Promotional Section */
+.j-promo-band-section {
+  background-color: #1c1010;
+  min-height: 220px;
+  padding: 40px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* Section 5: Dark Order Form Overrides */
+.j-order-section {
+  background-color: #0a0907;
+  padding: 58px 16px 56px;
+}
+
+.j-order-card {
+  max-width: 503px;
+  margin: 0 auto;
+  background-color: #15110c;
+  border: 1px solid rgba(220, 38, 38, 0.4);
+  border-radius: 22px;
+  padding: 34px 30px 28px;
+}
+
+.j-order-shield-wrap {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background-color: rgba(220, 38, 38, 0.16);
+  color: #e62e38;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.j-order-heading {
+  margin: 14px 0 0;
+  font-size: 25px;
+  font-weight: 800;
+  line-height: 1.28;
+  color: #ffffff;
+  text-align: center;
+}
+
+.j-order-subtitle {
+  margin: 8px 0 0;
+  font-size: 11px;
+  color: #9c9489;
+  text-align: center;
+}
+
+.j-order-price-box {
+  margin-top: 22px;
+  background-color: rgba(220, 38, 38, 0.06);
+  border: 1px solid rgba(220, 38, 38, 0.28);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+
+.j-order-price-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.j-order-price-amount {
+  font-size: 18px;
+  font-weight: 800;
+  color: #e62e38;
+}
+
+.j-order-card .form-label {
+  color: #d6d0c8;
+}
+
+.j-order-card .form-label-optional {
+  color: #7c746a;
+}
+
+.j-order-card .form-input-pill,
+.j-order-card .form-textarea,
+.j-order-card .form-select-pill {
+  background-color: #1b1611;
+  border-color: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+}
+
+.j-order-card .form-input-pill::placeholder,
+.j-order-card .form-textarea::placeholder {
+  color: #6b645c;
+}
+
+.j-order-card .form-input-pill:focus,
+.j-order-card .form-textarea:focus,
+.j-order-card .form-select-pill:focus {
+  border-color: #dc2626;
+}
+
+.j-order-card .qty-stepper {
+  background-color: #1b1611;
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.j-order-card .qty-btn {
+  color: #d6d0c8;
+}
+
+.j-order-card .qty-btn:hover {
+  background-color: rgba(255, 255, 255, 0.1);
+}
+
+.j-order-card .qty-value {
+  color: #ffffff;
+}
+
+.j-order-summary-box {
+  margin-top: 4px;
+  background-color: rgba(220, 38, 38, 0.06);
+  border: 1px solid rgba(220, 38, 38, 0.28);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+
+.j-order-summary-box .order-summary-line {
+  color: #b5ada3;
+}
+
+.j-order-summary-box .order-summary-divider {
+  border-top-color: rgba(255, 255, 255, 0.1);
+}
+
+.j-order-summary-box .order-summary-total {
+  color: #ffffff;
+}
+
+.j-order-summary-box .order-summary-total-price {
+  color: #e62e38;
+}
+
+.j-order-submit-btn {
+  margin-top: 4px;
+  width: 100%;
+  height: 48px;
+  border: none;
+  border-radius: 9999px;
+  background-color: #dc2626;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+}
+
+.j-order-submit-btn:hover:not(:disabled) {
+  background-color: #b91c1c;
+}
+
+.j-order-card .trust-indicators-wrap {
+  border-top-color: rgba(255, 255, 255, 0.08);
+}
+
+.j-order-card .trust-indicator-item,
+.j-order-card .trust-indicator-label {
+  color: #a8a095;
+}
+
+/* Section 6: Dark Contact Section */
+.j-contact-section {
+  background-color: #0a0907;
+  padding: 36px 16px 46px;
+}
+
+.j-contact-card {
+  background-color: #120f0a;
+  border: 1px solid rgba(255, 255, 255, 0.07);
+  border-radius: 16px;
+  padding: 26px 20px 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.j-contact-icon-circle {
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  background-color: rgba(220, 38, 38, 0.16);
+  color: #e62e38;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.j-contact-label {
+  margin: 14px 0 0;
+  font-size: 11.5px;
+  color: #8b8378;
+}
+
+.j-contact-phone {
+  margin: 4px 0 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: #e62e38;
+}
+
+.j-contact-call-btn {
+  margin-top: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 6px 18px;
+  border-radius: 9999px;
+  background-color: #dc2626;
+  border: 1px solid #dc2626;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+/* Footer & Sticky Bar Overrides for JINGSENG */
+.j-site-footer {
+  background-color: #0a0907;
+  padding: 20px 16px 76px;
+  text-align: center;
+}
+
+.j-site-footer .footer-text {
+  color: #8b8378;
+}
+
+.j-sticky-bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: #0d0b08;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 6px 16px;
+  z-index: 50;
+}
+
+.j-sticky-action-light {
+  height: 36px;
+  border-radius: 8px;
+  background-color: #16120d;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  font-size: 9.5px;
+  font-weight: 600;
+  color: #e62e38;
+}
+
+.j-sticky-action-whatsapp {
+  color: #22c55e;
+}
+
+.j-sticky-action-order {
+  height: 36px;
+  border: none;
+  border-radius: 8px;
+  background-color: #dc2626;
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+/* Responsive JINGSENG */
+@media (max-width: 960px) {
+  .j-hero-container {
+    max-width: 720px;
+    grid-template-columns: 340px 1fr;
+    gap: 28px;
+  }
+
+  .j-gallery-main-frame {
+    height: 260px;
+  }
+
+  .j-product-info {
+    padding-top: 12px;
+  }
+
+  .j-product-title {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 720px) {
+  .j-hero-section {
+    padding: 24px 16px 36px;
+  }
+
+  .j-hero-container {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .j-gallery-main-frame {
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .j-gallery-thumbs-row {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .j-gallery-thumb-btn {
+    width: 56px;
+    height: 56px;
+  }
+
+  .j-hero-highlights {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 20px;
+  }
+
+  .j-product-info {
+    padding-top: 0;
+  }
+
+  .j-product-title {
+    font-size: 24px;
+  }
+
+  .j-price-cta-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .j-cta-stack {
+    width: 100%;
+  }
+
+  .j-gold-btn,
+  .j-call-btn {
+    width: 100%;
+    height: 42px;
+  }
+
+  .j-why-section {
+    min-height: 220px;
+    padding: 48px 16px;
+  }
+
+  .j-special-offer-section {
+    padding: 44px 14px;
+  }
+
+  .j-promo-band-section {
+    min-height: 160px;
+    padding: 36px 16px;
+  }
+
+  .j-order-section {
+    padding: 40px 12px;
+  }
+
+  .j-order-card {
+    padding: 28px 18px 24px;
+  }
+
+  .j-section-heading {
+    font-size: 23px;
+  }
+}
