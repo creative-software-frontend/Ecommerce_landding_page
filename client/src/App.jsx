@@ -1,6 +1,9 @@
 import { useEffect } from 'react';
 import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
 import Home from './pages/Home';
+import LingLongDetails from './pages/LingLongDetails';
+import JingsengDetails from './pages/JingsengDetails';
+import UltraHotDetails from './pages/UltraHotDetails';
 import ProductDetails from './pages/ProductDetails';
 
 function ScrollToTop() {
@@ -19,6 +22,9 @@ function App() {
       <ScrollToTop />
       <Routes>
         <Route path="/" element={<Home />} />
+        <Route path="/products/ling-long" element={<LingLongDetails />} />
+        <Route path="/products/jingseng-plus" element={<JingsengDetails />} />
+        <Route path="/products/ultra-hot" element={<UltraHotDetails />} />
         <Route path="/product/:id" element={<ProductDetails />} />
       </Routes>
     </BrowserRouter>

@@ -1,0 +1,732 @@
+/* Ultra Hot Capsules Burgundy, Near-Black & Red Theme (/products/ultra-hot) */
+
+.ultrahot-page {
+  background-color: #1b0b15;
+  color: #ffffff;
+  font-family: var(--font-bengali);
+  min-height: 100vh;
+}
+
+/* Section 1: Hero */
+.u-hero-section {
+  background: linear-gradient(180deg, #1b0b15 0%, #260a19 55%, #2c0a1b 100%);
+  padding: 46px 16px 54px;
+}
+
+.u-hero-container {
+  max-width: 840px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 400px 1fr;
+  gap: 36px;
+  align-items: start;
+}
+
+.u-gallery-main-frame {
+  width: 100%;
+  height: 300px;
+  border-radius: 6px;
+  overflow: hidden;
+  background-color: #e5e5e5;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+}
+
+.u-gallery-thumbs-grid {
+  margin-top: 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.u-gallery-thumbs-row {
+  display: flex;
+  justify-content: center;
+  gap: 9px;
+}
+
+.u-gallery-thumb-btn {
+  width: 66px;
+  height: 66px;
+  padding: 3px;
+  border-radius: 10px;
+  background-color: #240c18;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  cursor: pointer;
+  transition: border-color 0.15s ease;
+  flex-shrink: 0;
+}
+
+.u-gallery-thumb-btn--active {
+  border: 2px solid #dc2626;
+  box-shadow: 0 0 10px rgba(220, 38, 38, 0.35);
+}
+
+.u-hero-highlights {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-top: 26px;
+}
+
+.u-hero-highlight-num {
+  font-size: 11.5px;
+  font-weight: 700;
+  color: #e62e38;
+  line-height: 1;
+}
+
+.u-hero-highlight-text {
+  font-size: 10.5px;
+  line-height: 1.35;
+  color: #e2d8dd;
+}
+
+/* Right Column */
+.u-product-info {
+  padding-top: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.u-offer-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: rgba(220, 38, 38, 0.16);
+  border: 1px solid rgba(220, 38, 38, 0.4);
+  color: #e62e38;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 4px 13px;
+  border-radius: 9999px;
+}
+
+.u-product-title {
+  margin: 14px 0 0;
+  font-size: 31px;
+  font-weight: 800;
+  line-height: 1.25;
+  color: #ffffff;
+}
+
+.u-product-desc {
+  margin: 14px 0 0;
+  font-size: 12.5px;
+  line-height: 1.55;
+  color: #c2b6bd;
+}
+
+.u-trust-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+.u-trust-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  background-color: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 9999px;
+  padding: 6px 14px;
+  font-size: 11.5px;
+  font-weight: 500;
+  color: #e2d8dd;
+}
+
+.u-price-cta-row {
+  width: 100%;
+  margin-top: 22px;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.u-price-current {
+  font-size: 27px;
+  font-weight: 800;
+  color: #e62e38;
+  line-height: 1.1;
+}
+
+.u-price-old {
+  font-size: 13px;
+  color: #9e9098;
+  text-decoration: line-through;
+}
+
+.u-price-cod-note {
+  margin: 6px 0 0;
+  font-size: 11px;
+  color: #b5a7af;
+}
+
+.u-cta-stack {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.u-gold-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 172px;
+  height: 36px;
+  border: none;
+  border-radius: 9999px;
+  background-color: #dc2626;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.u-gold-btn:hover {
+  background-color: #b91c1c;
+}
+
+.u-call-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  width: 172px;
+  height: 34px;
+  border-radius: 9999px;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  background-color: rgba(255, 255, 255, 0.03);
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Shared Section Headings */
+.u-section-heading {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 800;
+  line-height: 1.3;
+  color: #ffffff;
+  text-align: center;
+}
+
+.u-heading-underline {
+  display: flex;
+  width: 72px;
+  height: 4px;
+  border-radius: 9999px;
+  overflow: hidden;
+  margin: 14px auto 0;
+}
+
+.u-heading-underline__left {
+  width: 50%;
+  background-color: #dc2626;
+}
+
+.u-heading-underline__right {
+  width: 50%;
+  background-color: rgba(255, 255, 255, 0.18);
+}
+
+/* Section 2: Problem Section */
+.u-problem-section {
+  background-color: #2c0a1b;
+  padding: 60px 16px 64px;
+}
+
+.u-problem-container {
+  max-width: 674px;
+  margin: 0 auto;
+}
+
+.u-problem-subtitle {
+  margin: 16px auto 0;
+  max-width: 560px;
+  font-size: 11.5px;
+  line-height: 1.65;
+  color: #d6cbd1;
+  text-align: center;
+}
+
+.u-cards-grid-2 {
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px 18px;
+}
+
+.u-problem-card {
+  background-color: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  padding: 20px 22px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+.u-num-badge {
+  width: 34px;
+  height: 34px;
+  border-radius: 9999px;
+  background-color: rgba(220, 38, 38, 0.18);
+  color: #e62e38;
+  font-size: 12px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.u-card-title {
+  margin: 0;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.35;
+}
+
+.u-card-desc {
+  margin: 6px 0 0;
+  font-size: 11px;
+  line-height: 1.55;
+  color: #b5a7af;
+}
+
+/* Section 3: Why Choose ULTRAHOT */
+.u-why-section {
+  background-color: #1b0b15;
+  padding: 58px 16px 64px;
+}
+
+.u-why-container {
+  max-width: 674px;
+  margin: 0 auto;
+}
+
+.u-why-heading-wrap {
+  display: flex;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 10px;
+}
+
+.u-why-card {
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.09);
+  border-radius: 14px;
+  padding: 20px 22px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+/* Section 4: Authenticity Section */
+.u-auth-section {
+  background-color: #2c0a1b;
+  padding: 56px 16px 62px;
+}
+
+.u-auth-container {
+  max-width: 782px;
+  margin: 0 auto;
+}
+
+.u-auth-grid {
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 18px;
+}
+
+.u-auth-card {
+  background-color: rgba(255, 255, 255, 0.035);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 14px;
+  padding: 22px 24px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+}
+
+/* Section 5: Ultra Hot Order Form */
+.u-order-section {
+  background-color: #1b0b15;
+  padding: 58px 16px 46px;
+}
+
+.u-order-card {
+  max-width: 472px;
+  margin: 0 auto;
+  background-color: #260e1b;
+  border: 1px solid rgba(220, 38, 38, 0.4);
+  border-radius: 22px;
+  padding: 32px 28px 26px;
+}
+
+.u-order-shield-wrap {
+  width: 44px;
+  height: 44px;
+  border-radius: 12px;
+  background-color: rgba(220, 38, 38, 0.16);
+  color: #e62e38;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+}
+
+.u-order-heading {
+  margin: 14px 0 0;
+  font-size: 25px;
+  font-weight: 800;
+  line-height: 1.28;
+  color: #ffffff;
+  text-align: center;
+}
+
+.u-order-subtitle {
+  margin: 8px 0 0;
+  font-size: 11px;
+  color: #b5a7af;
+  text-align: center;
+}
+
+.u-order-price-box {
+  margin-top: 22px;
+  background-color: rgba(220, 38, 38, 0.06);
+  border: 1px solid rgba(220, 38, 38, 0.28);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+
+.u-order-price-label {
+  font-size: 12px;
+  font-weight: 700;
+  color: #ffffff;
+}
+
+.u-order-price-amount {
+  font-size: 18px;
+  font-weight: 800;
+  color: #e62e38;
+}
+
+.u-order-card .form-label {
+  color: #e2d8dd;
+}
+
+.u-order-card .form-label-optional {
+  color: #9e9098;
+}
+
+.u-order-card .form-input-pill,
+.u-order-card .form-textarea,
+.u-order-card .form-select-pill {
+  background-color: rgba(255, 255, 255, 0.03);
+  border-color: rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+}
+
+.u-order-card .form-input-pill::placeholder,
+.u-order-card .form-textarea::placeholder {
+  color: #8a7b84;
+}
+
+.u-order-card .form-select-pill option {
+  background-color: #260e1b;
+  color: #ffffff;
+}
+
+.u-order-card .qty-stepper {
+  background-color: rgba(255, 255, 255, 0.03);
+  border-color: rgba(255, 255, 255, 0.14);
+}
+
+.u-order-card .qty-btn {
+  color: #e2d8dd;
+}
+
+.u-order-card .qty-value {
+  color: #ffffff;
+}
+
+.u-order-summary-box {
+  margin-top: 4px;
+  background-color: rgba(220, 38, 38, 0.06);
+  border: 1px solid rgba(220, 38, 38, 0.28);
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+
+.u-order-summary-box .order-summary-line {
+  color: #c2b6bd;
+}
+
+.u-order-summary-box .order-summary-divider {
+  border-top-color: rgba(255, 255, 255, 0.1);
+}
+
+.u-order-summary-box .order-summary-total {
+  color: #ffffff;
+}
+
+.u-order-summary-box .order-summary-total-price {
+  color: #e62e38;
+}
+
+.u-order-submit-btn {
+  margin-top: 4px;
+  width: 100%;
+  height: 48px;
+  border: none;
+  border-radius: 9999px;
+  background-color: #dc2626;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.u-order-submit-btn:hover:not(:disabled) {
+  background-color: #b91c1c;
+}
+
+.u-order-card .trust-indicators-wrap {
+  border-top-color: rgba(255, 255, 255, 0.1);
+}
+
+.u-order-card .trust-indicator-item,
+.u-order-card .trust-indicator-label {
+  color: #b5a7af;
+}
+
+/* Section 6: Dual Contact Cards */
+.u-contact-section {
+  background-color: #1b0b15;
+  padding: 36px 16px 48px;
+}
+
+.u-contact-card {
+  background-color: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 16px;
+  padding: 26px 20px 24px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.u-contact-icon-gold {
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  background-color: rgba(220, 38, 38, 0.16);
+  color: #e62e38;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.u-contact-icon-green {
+  width: 40px;
+  height: 40px;
+  border-radius: 9999px;
+  background-color: rgba(0, 217, 126, 0.14);
+  color: #00d97e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.u-contact-label {
+  margin: 14px 0 0;
+  font-size: 11.5px;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+.u-contact-phone-gold {
+  margin: 4px 0 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: #e62e38;
+}
+
+.u-contact-phone-green {
+  margin: 4px 0 0;
+  font-size: 15px;
+  font-weight: 700;
+  color: #00d97e;
+}
+
+.u-contact-btn-yellow {
+  margin-top: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 7px 18px;
+  border-radius: 9999px;
+  background-color: #dc2626;
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.u-contact-btn-green {
+  margin-top: 14px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  padding: 7px 18px;
+  border-radius: 9999px;
+  background-color: #00d97e;
+  color: #052818;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+/* Footer & Sticky Bar */
+.u-site-footer {
+  background-color: #1b0b15;
+  padding: 20px 16px 76px;
+  text-align: center;
+}
+
+.u-site-footer .footer-text {
+  color: #9e9098;
+}
+
+.u-sticky-bottom-bar {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background-color: #14080f;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding: 6px 16px;
+  z-index: 50;
+}
+
+.u-sticky-action-light {
+  height: 36px;
+  border-radius: 8px;
+  background-color: #210e19;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 1px;
+  font-size: 9.5px;
+  font-weight: 600;
+  color: #e62e38;
+}
+
+.u-sticky-action-whatsapp {
+  color: #00d97e;
+}
+
+/* Responsive Ultra Hot */
+@media (max-width: 960px) {
+  .u-hero-container {
+    max-width: 720px;
+    grid-template-columns: 340px 1fr;
+    gap: 28px;
+  }
+
+  .u-gallery-main-frame {
+    height: 260px;
+  }
+
+  .u-product-title {
+    font-size: 26px;
+  }
+}
+
+@media (max-width: 720px) {
+  .u-hero-section {
+    padding: 24px 16px 36px;
+  }
+
+  .u-hero-container {
+    grid-template-columns: 1fr;
+    gap: 24px;
+  }
+
+  .u-gallery-main-frame {
+    height: auto;
+    aspect-ratio: 4 / 3;
+  }
+
+  .u-gallery-thumbs-row {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .u-gallery-thumb-btn {
+    width: 56px;
+    height: 56px;
+  }
+
+  .u-hero-highlights {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 20px;
+  }
+
+  .u-product-info {
+    padding-top: 0;
+  }
+
+  .u-product-title {
+    font-size: 23px;
+  }
+
+  .u-price-cta-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .u-cta-stack {
+    width: 100%;
+  }
+
+  .u-gold-btn,
+  .u-call-btn {
+    width: 100%;
+    height: 42px;
+  }
+
+  .u-cards-grid-2,
+  .u-auth-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .u-order-card {
+    padding: 28px 18px 24px;
+  }
+
+  .u-section-heading {
+    font-size: 23px;
+  }
+}

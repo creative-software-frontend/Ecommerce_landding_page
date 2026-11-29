@@ -4,11 +4,22 @@ import { API_URL } from '../config';
 import { PRODUCTS } from '../data/products';
 
 function Home() {
-  const [products, setProducts] = useState([]);
-  const [loading, setLoading] = useState(true);
+  const hasConfiguredApi = Boolean(import.meta.env.VITE_API_URL);
+  const isRemoteHost =
+    typeof window !== 'undefined' &&
+    window.location.hostname !== 'localhost' &&
+    window.location.hostname !== '127.0.0.1';
+  const shouldFetchApi = hasConfiguredApi || isRemoteHost;
+
+  const [products, setProducts] = useState(shouldFetchApi ? [] : PRODUCTS);
+  const [loading, setLoading] = useState(shouldFetchApi);
   const [error, setError] = useState('');
 
   useEffect(() => {
+    if (!shouldFetchApi) {
+      return;
+    }
+
     const fetchProducts = async () => {
       try {
         const response = await fetch(`${API_URL}/api/products`);
@@ -27,7 +38,7 @@ function Home() {
     };
 
     fetchProducts();
-  }, []);
+  }, [shouldFetchApi]);
 
   return (
     <div className="min-h-screen bg-[#0a0a0a] text-white flex flex-col items-center px-4 py-12">
@@ -73,8 +84,17 @@ function Home() {
                     {product.name}
                   </h2>
                   <Link
-                    to={`/product/${product.id}`}
-                    className="text-[#ef4444] text-sm font-semibold inline-block hover:underline"
+                    to={
+                      product.id === 'ling-long'
+                        ? '/products/ling-long'
+                        : product.id === 'jingseng-plus'
+                          ? '/products/jingseng-plus'
+                          : product.id === 'ultra-hot'
+                            ? '/products/ultra-hot'
+                            : `/product/${product.id}`
+                    }
+                    style={{ color: '#8B0000' }}
+                    className="text-[#e60023] text-sm font-semibold inline-block hover:underline"
                   >
                     বিস্তারিত &gt;
                   </Link>
