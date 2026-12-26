@@ -1,3 +1,4 @@
+import { useEffect } from 'react';
 import { JINGSENG_HIGHLIGHTS, JINGSENG_PRODUCT } from '../data/jingsengData';
 import ProductGallery from '../components/ProductGallery';
 import JingsengHero from '../components/JingsengHero';
@@ -13,6 +14,14 @@ import StickyBottomBar from '../components/StickyBottomBar';
  * Pixel-accurate JINGSENG PLUS product details page (/products/jingseng-plus).
  */
 function JingsengDetails() {
+  useEffect(() => {
+    const previousTitle = document.title;
+    document.title = 'JINGSENG PLUS | Power Zenox';
+    return () => {
+      document.title = previousTitle;
+    };
+  }, []);
+
   const scrollToOrderForm = () => {
     const el = document.getElementById('order-form');
     if (el) {

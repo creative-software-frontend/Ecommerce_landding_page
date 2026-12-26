@@ -23,7 +23,7 @@ function ProductInfo({ product, onOrderClick }) {
           ১০০% অরিজিনাল
         </span>
         <span className="trust-pill">
-          <Truck size={15} color="#dc2626" strokeWidth={2.2} />
+          <Truck size={15} color="#cc0000" strokeWidth={2.2} />
           সারা দেশে হোম ডেলিভারি
         </span>
       </div>

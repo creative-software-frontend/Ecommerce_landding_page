@@ -7,8 +7,6 @@ dist/
 dist-ssr/
 
 # Environment files
-.env
-.env.*
 !.env.example
 
 # Logs & OS files
@@ -16,3 +14,4 @@ logs/
 *.log
 *.local
 .DS_Store
+config.bat

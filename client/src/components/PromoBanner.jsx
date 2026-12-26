@@ -1,10 +1,16 @@
-import { ArrowRight, CheckCircle2, ShoppingCart } from 'lucide-react';
+import { ArrowRight, CheckCircle2, ShieldCheck, ShoppingCart } from 'lucide-react';
 import { PROMO_FEATURES } from '../data/lingLongData';
+import { toBengaliNumber } from '../utils/formatters';
 
 /**
- * Section 4: Dark promotional banner spanning PDF pages 1 and 2 seamlessly.
+ * Section 4: Dark promotional banner with product showcase and key benefits.
  */
-function PromoBanner({ blurImage, onOrderClick }) {
+function PromoBanner({ blurImage, product, onOrderClick }) {
+  const productImage = product?.promoImage || '/images/ling-long/ling-long-card.webp';
+  const productName = product?.name || 'Ling Long Capsules';
+  const price = product?.price ?? 1500;
+  const oldPrice = product?.oldPrice ?? 2950;
+
   return (
     <section className="promo-section">
       <div className="promo-card">
@@ -15,6 +21,27 @@ function PromoBanner({ blurImage, onOrderClick }) {
           className="promo-blur-bg"
         />
         <div className="promo-gradient-overlay" aria-hidden="true" />
+
+        <div className="promo-visual">
+          <div className="promo-product-frame">
+            <span className="promo-original-badge">
+              <ShieldCheck size={13} strokeWidth={2.2} />
+              <span>১০০% অরিজিনাল</span>
+            </span>
+            <img
+              src={productImage}
+              alt={productName}
+              className="promo-product-img"
+            />
+            <div className="promo-product-meta">
+              <span className="promo-product-name">{productName}</span>
+              <div className="promo-product-prices">
+                <span className="promo-price-old">৳ {toBengaliNumber(oldPrice)}</span>
+                <span className="promo-price-now">৳ {toBengaliNumber(price)}</span>
+              </div>
+            </div>
+          </div>
+        </div>
 
         <div className="promo-content">
           <h2 className="promo-heading">

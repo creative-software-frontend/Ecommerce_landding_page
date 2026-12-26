@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { BrowserRouter, Route, Routes, useLocation } from 'react-router-dom';
+import { BrowserRouter, Navigate, Route, Routes, useLocation } from 'react-router-dom';
 import Home from './pages/Home';
 import LingLongDetails from './pages/LingLongDetails';
 import JingsengDetails from './pages/JingsengDetails';
@@ -25,6 +25,7 @@ function App() {
         <Route path="/products/ling-long" element={<LingLongDetails />} />
         <Route path="/products/jingseng-plus" element={<JingsengDetails />} />
         <Route path="/products/ultra-hot" element={<UltraHotDetails />} />
+        <Route path="/product/jingseng-plus" element={<Navigate to="/products/jingseng-plus" replace />} />
         <Route path="/product/:id" element={<ProductDetails />} />
       </Routes>
     </BrowserRouter>

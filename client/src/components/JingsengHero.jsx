@@ -22,7 +22,7 @@ function JingsengHero({ product, onOrderClick }) {
           ১০০% অরিজিনাল
         </span>
         <span className="j-trust-pill">
-          <Truck size={15} color="#dc2626" strokeWidth={2.2} />
+          <Truck size={15} color="#f0c44d" strokeWidth={2.2} />
           সারা দেশে হোম ডেলিভারি
         </span>
       </div>

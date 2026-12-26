@@ -3,6 +3,13 @@ import { Link } from 'react-router-dom';
 import { API_URL } from '../config';
 import { PRODUCTS } from '../data/products';
 
+function getProductRoute(productId) {
+  if (productId === 'ling-long') return '/products/ling-long';
+  if (productId === 'jingseng-plus') return '/products/jingseng-plus';
+  if (productId === 'ultra-hot') return '/products/ultra-hot';
+  return `/product/${productId}`;
+}
+
 function Home() {
   const hasConfiguredApi = Boolean(import.meta.env.VITE_API_URL);
   const isRemoteHost =
@@ -41,24 +48,24 @@ function Home() {
   }, [shouldFetchApi]);
 
   return (
-    <div className="min-h-screen bg-[#0a0a0a] text-white flex flex-col items-center px-4 py-12">
+    <div className="min-h-screen bg-[#0a0a0a] text-white flex flex-col items-center px-4 sm:px-6 pt-6 pb-14">
       {/* Top Header */}
-      <header className="flex flex-col items-center text-center mb-12">
+      <header className="flex flex-col items-center text-center mb-8 sm:mb-9">
         <img
           src="/images/logo.png"
           alt="Power Zenox Logo"
-          className="w-24 h-24 rounded-full border-2 border-amber-500/70 object-cover mb-4"
+          className="w-24 h-24 sm:w-28 sm:h-28 rounded-full border-2 border-amber-500/75 object-cover mb-3 shadow-[0_0_24px_rgba(245,158,11,0.18)]"
         />
-        <h1 className="text-2xl sm:text-3xl font-bold text-white tracking-tight mb-3">
+        <h1 className="text-[22px] sm:text-[28px] font-bold text-white tracking-tight leading-snug mb-2">
           Welcome to Power Zenox
         </h1>
-        <span className="bg-[#1d4ed8] text-white text-xs font-semibold px-3 py-1 rounded">
+        <span className="bg-[#143883] text-white text-[11px] sm:text-xs font-semibold px-2 py-0.5 rounded-[2px] inline-block leading-tight">
           Explore our premium products
         </span>
       </header>
 
       {/* Product Grid */}
-      <main className="w-full max-w-4xl">
+      <main className="w-full max-w-[780px]">
         {loading && (
           <p className="text-center text-neutral-400 text-sm">Loading products...</p>
         )}
@@ -68,39 +75,37 @@ function Home() {
         )}
 
         {!loading && !error && (
-          <div className="max-w-4xl grid grid-cols-1 sm:grid-cols-2 gap-6 mx-auto">
-            {products.map((product) => (
-              <div
-                key={product.id}
-                className="bg-[#141414] rounded-xl overflow-hidden"
-              >
-                <img
-                  src={product.image}
-                  alt={product.name}
-                  className="w-full h-64 object-cover"
-                />
-                <div className="p-5 text-center">
-                  <h2 className="text-lg font-bold text-white mb-2">
-                    {product.name}
-                  </h2>
-                  <Link
-                    to={
-                      product.id === 'ling-long'
-                        ? '/products/ling-long'
-                        : product.id === 'jingseng-plus'
-                          ? '/products/jingseng-plus'
-                          : product.id === 'ultra-hot'
-                            ? '/products/ultra-hot'
-                            : `/product/${product.id}`
-                    }
-                    style={{ color: '#8B0000' }}
-                    className="text-[#e60023] text-sm font-semibold inline-block hover:underline"
-                  >
-                    বিস্তারিত &gt;
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 sm:gap-5 mx-auto">
+            {products.map((product) => {
+              const route = getProductRoute(product.id);
+              return (
+                <article
+                  key={product.id}
+                  className="bg-[#181818] rounded-[14px] overflow-hidden border border-white/[0.04] transition-transform duration-200 hover:-translate-y-0.5"
+                >
+                  <Link to={route} className="block">
+                    <img
+                      src={product.image}
+                      alt={product.name}
+                      className="w-full aspect-[4/3] object-cover object-center"
+                    />
                   </Link>
-                </div>
-              </div>
-            ))}
+                  <div className="px-4 pt-3.5 pb-4 text-center bg-[#181818]">
+                    <h2 className="text-[15px] sm:text-base font-bold text-white leading-snug mb-1.5">
+                      <Link to={route} className="hover:text-neutral-200 transition-colors">
+                        {product.name}
+                      </Link>
+                    </h2>
+                    <Link
+                      to={route}
+                      className="text-[#e10b22] text-sm font-semibold inline-block hover:underline"
+                    >
+                      বিস্তারিত &gt;
+                    </Link>
+                  </div>
+                </article>
+              );
+            })}
           </div>
         )}
       </main>

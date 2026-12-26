@@ -2,10 +2,10 @@ import { Flame, Leaf, ShieldCheck, Zap } from 'lucide-react';
 import { ULTRA_HOT_WHY_CHOOSE } from '../data/ultraHotData';
 
 const ICON_MAP = {
-  energy: { Icon: Zap, color: '#dc2626' },
-  intimacy: { Icon: Flame, color: '#dc2626' },
+  energy: { Icon: Zap, color: '#f0c44d' },
+  intimacy: { Icon: Flame, color: '#f0c44d' },
   herbal: { Icon: Leaf, color: '#22c55e' },
-  safe: { Icon: ShieldCheck, color: '#dc2626' },
+  safe: { Icon: ShieldCheck, color: '#f0c44d' },
 };
 
 /**

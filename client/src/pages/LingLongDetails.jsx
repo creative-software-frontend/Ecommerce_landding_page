@@ -48,6 +48,7 @@ function LingLongDetails() {
         {/* Section 4: Dark Promotional Banner */}
         <PromoBanner
           blurImage={LING_LONG_PRODUCT.promoBlurBg}
+          product={LING_LONG_PRODUCT}
           onOrderClick={scrollToOrderForm}
         />
 

@@ -33,7 +33,7 @@ function SpecialOffer({ product, onOrderClick }) {
         </div>
 
         <div className="j-stock-pill">
-          <Clock size={12} color="#dc2626" strokeWidth={2} />
+          <Clock size={12} color="#f0c44d" strokeWidth={2} />
           <span>স্টক দ্রুত ফুরিয়ে যাচ্ছে!</span>
         </div>
 

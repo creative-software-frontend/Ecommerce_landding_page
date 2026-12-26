@@ -30,8 +30,11 @@ function StickyBottomBar({
       ? 'u-sticky-action-light u-sticky-action-whatsapp'
       : 'sticky-action-light sticky-action-whatsapp';
 
-  const orderClass =
-    isJingseng || isUltraHot ? 'j-sticky-action-order' : 'sticky-action-order';
+  const orderClass = isJingseng
+    ? 'j-sticky-action-order'
+    : isUltraHot
+      ? 'u-sticky-action-order'
+      : 'sticky-action-order';
 
   return (
     <div className={barClass} role="region" aria-label="Quick actions">

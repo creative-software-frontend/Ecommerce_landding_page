@@ -1,7 +1,7 @@
-/* Ultra Hot Capsules Burgundy, Near-Black & Red Theme (/products/ultra-hot) */
+/* Ultra Hot Capsules Dark & Golden Theme (/products/ultra-hot) */
 
 .ultrahot-page {
-  background-color: #1b0b15;
+  background-color: #0a0907;
   color: #ffffff;
   font-family: var(--font-bengali);
   min-height: 100vh;
@@ -9,7 +9,7 @@
 
 /* Section 1: Hero */
 .u-hero-section {
-  background: linear-gradient(180deg, #1b0b15 0%, #260a19 55%, #2c0a1b 100%);
+  background: radial-gradient(circle at 28% 36%, #241010 0%, #150b0b 52%, #0c0a08 100%);
   padding: 46px 16px 54px;
 }
 
@@ -27,8 +27,8 @@
   height: 300px;
   border-radius: 6px;
   overflow: hidden;
-  background-color: #e5e5e5;
-  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.45);
+  background-color: #090705;
+  box-shadow: 0 16px 36px rgba(0, 0, 0, 0.55);
 }
 
 .u-gallery-thumbs-grid {
@@ -50,16 +50,16 @@
   height: 66px;
   padding: 3px;
   border-radius: 10px;
-  background-color: #240c18;
-  border: 1px solid rgba(255, 255, 255, 0.16);
+  background-color: #14100b;
+  border: 1px solid rgba(255, 255, 255, 0.14);
   cursor: pointer;
   transition: border-color 0.15s ease;
   flex-shrink: 0;
 }
 
 .u-gallery-thumb-btn--active {
-  border: 2px solid #dc2626;
-  box-shadow: 0 0 10px rgba(220, 38, 38, 0.35);
+  border: 2px solid #e6b93d;
+  box-shadow: 0 0 10px rgba(230, 185, 61, 0.35);
 }
 
 .u-hero-highlights {
@@ -72,14 +72,14 @@
 .u-hero-highlight-num {
   font-size: 11.5px;
   font-weight: 700;
-  color: #e62e38;
+  color: #f0c44d;
   line-height: 1;
 }
 
 .u-hero-highlight-text {
   font-size: 10.5px;
   line-height: 1.35;
-  color: #e2d8dd;
+  color: #d6d0c8;
 }
 
 /* Right Column */
@@ -94,9 +94,9 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  background-color: rgba(220, 38, 38, 0.16);
-  border: 1px solid rgba(220, 38, 38, 0.4);
-  color: #e62e38;
+  background-color: rgba(230, 185, 61, 0.14);
+  border: 1px solid rgba(230, 185, 61, 0.4);
+  color: #f0c44d;
   font-size: 11px;
   font-weight: 600;
   padding: 4px 13px;
@@ -115,7 +115,7 @@
   margin: 14px 0 0;
   font-size: 12.5px;
   line-height: 1.55;
-  color: #c2b6bd;
+  color: #b5ada3;
 }
 
 .u-trust-pills {
@@ -129,13 +129,13 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  background-color: rgba(255, 255, 255, 0.035);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 9999px;
   padding: 6px 14px;
   font-size: 11.5px;
   font-weight: 500;
-  color: #e2d8dd;
+  color: #d6d0c8;
 }
 
 .u-price-cta-row {
@@ -150,20 +150,20 @@
 .u-price-current {
   font-size: 27px;
   font-weight: 800;
-  color: #e62e38;
+  color: #f0c44d;
   line-height: 1.1;
 }
 
 .u-price-old {
   font-size: 13px;
-  color: #9e9098;
+  color: #7c746a;
   text-decoration: line-through;
 }
 
 .u-price-cod-note {
   margin: 6px 0 0;
   font-size: 11px;
-  color: #b5a7af;
+  color: #9c9489;
 }
 
 .u-cta-stack {
@@ -182,15 +182,16 @@
   height: 36px;
   border: none;
   border-radius: 9999px;
-  background-color: #dc2626;
-  color: #ffffff;
+  background-color: #e6b93d;
+  color: #0a0907;
   font-size: 13px;
   font-weight: 700;
   cursor: pointer;
+  transition: background-color 0.15s ease;
 }
 
 .u-gold-btn:hover {
-  background-color: #b91c1c;
+  background-color: #cf9f24;
 }
 
 .u-call-btn {
@@ -202,10 +203,15 @@
   height: 34px;
   border-radius: 9999px;
   border: 1px solid rgba(255, 255, 255, 0.18);
-  background-color: rgba(255, 255, 255, 0.03);
+  background-color: rgba(255, 255, 255, 0.02);
   color: #ffffff;
   font-size: 12px;
   font-weight: 600;
+  transition: border-color 0.15s ease;
+}
+
+.u-call-btn:hover {
+  border-color: rgba(230, 185, 61, 0.7);
 }
 
 /* Shared Section Headings */
@@ -229,7 +235,7 @@
 
 .u-heading-underline__left {
   width: 50%;
-  background-color: #dc2626;
+  background-color: #e6b93d;
 }
 
 .u-heading-underline__right {
@@ -239,7 +245,7 @@
 
 /* Section 2: Problem Section */
 .u-problem-section {
-  background-color: #2c0a1b;
+  background-color: #100b08;
   padding: 60px 16px 64px;
 }
 
@@ -253,7 +259,7 @@
   max-width: 560px;
   font-size: 11.5px;
   line-height: 1.65;
-  color: #d6cbd1;
+  color: #b5ada3;
   text-align: center;
 }
 
@@ -265,8 +271,8 @@
 }
 
 .u-problem-card {
-  background-color: rgba(255, 255, 255, 0.035);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background-color: #16110b;
+  border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 14px;
   padding: 20px 22px;
   display: flex;
@@ -278,8 +284,8 @@
   width: 34px;
   height: 34px;
   border-radius: 9999px;
-  background-color: rgba(220, 38, 38, 0.18);
-  color: #e62e38;
+  background-color: rgba(230, 185, 61, 0.16);
+  color: #f0c44d;
   font-size: 12px;
   font-weight: 700;
   display: flex;
@@ -301,12 +307,12 @@
   margin: 6px 0 0;
   font-size: 11px;
   line-height: 1.55;
-  color: #b5a7af;
+  color: #9c9489;
 }
 
 /* Section 3: Why Choose ULTRAHOT */
 .u-why-section {
-  background-color: #1b0b15;
+  background-color: #0a0907;
   padding: 58px 16px 64px;
 }
 
@@ -323,8 +329,8 @@
 }
 
 .u-why-card {
-  background-color: rgba(255, 255, 255, 0.03);
-  border: 1px solid rgba(255, 255, 255, 0.09);
+  background-color: #15110c;
+  border: 1px solid rgba(255, 255, 255, 0.08);
   border-radius: 14px;
   padding: 20px 22px;
   display: flex;
@@ -334,7 +340,7 @@
 
 /* Section 4: Authenticity Section */
 .u-auth-section {
-  background-color: #2c0a1b;
+  background-color: #1c1010;
   padding: 56px 16px 62px;
 }
 
@@ -351,8 +357,8 @@
 }
 
 .u-auth-card {
-  background-color: rgba(255, 255, 255, 0.035);
-  border: 1px solid rgba(255, 255, 255, 0.1);
+  background-color: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(230, 185, 61, 0.22);
   border-radius: 14px;
   padding: 22px 24px;
   display: flex;
@@ -362,15 +368,15 @@
 
 /* Section 5: Ultra Hot Order Form */
 .u-order-section {
-  background-color: #1b0b15;
+  background-color: #0a0907;
   padding: 58px 16px 46px;
 }
 
 .u-order-card {
   max-width: 472px;
   margin: 0 auto;
-  background-color: #260e1b;
-  border: 1px solid rgba(220, 38, 38, 0.4);
+  background-color: #15110c;
+  border: 1px solid rgba(230, 185, 61, 0.4);
   border-radius: 22px;
   padding: 32px 28px 26px;
 }
@@ -379,8 +385,8 @@
   width: 44px;
   height: 44px;
   border-radius: 12px;
-  background-color: rgba(220, 38, 38, 0.16);
-  color: #e62e38;
+  background-color: rgba(230, 185, 61, 0.16);
+  color: #f0c44d;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -399,14 +405,14 @@
 .u-order-subtitle {
   margin: 8px 0 0;
   font-size: 11px;
-  color: #b5a7af;
+  color: #9c9489;
   text-align: center;
 }
 
 .u-order-price-box {
   margin-top: 22px;
-  background-color: rgba(220, 38, 38, 0.06);
-  border: 1px solid rgba(220, 38, 38, 0.28);
+  background-color: rgba(230, 185, 61, 0.06);
+  border: 1px solid rgba(230, 185, 61, 0.28);
   border-radius: 12px;
   padding: 14px 16px;
 }
@@ -420,42 +426,52 @@
 .u-order-price-amount {
   font-size: 18px;
   font-weight: 800;
-  color: #e62e38;
+  color: #f0c44d;
+}
+
+.u-order-card .order-price-box-bottom {
+  color: #22c55e;
 }
 
 .u-order-card .form-label {
-  color: #e2d8dd;
+  color: #d6d0c8;
 }
 
 .u-order-card .form-label-optional {
-  color: #9e9098;
+  color: #7c746a;
 }
 
 .u-order-card .form-input-pill,
 .u-order-card .form-textarea,
 .u-order-card .form-select-pill {
-  background-color: rgba(255, 255, 255, 0.03);
+  background-color: #1b1611;
   border-color: rgba(255, 255, 255, 0.14);
   color: #ffffff;
 }
 
 .u-order-card .form-input-pill::placeholder,
 .u-order-card .form-textarea::placeholder {
-  color: #8a7b84;
+  color: #6b645c;
+}
+
+.u-order-card .form-input-pill:focus,
+.u-order-card .form-textarea:focus,
+.u-order-card .form-select-pill:focus {
+  border-color: #e6b93d;
 }
 
 .u-order-card .form-select-pill option {
-  background-color: #260e1b;
+  background-color: #15110c;
   color: #ffffff;
 }
 
 .u-order-card .qty-stepper {
-  background-color: rgba(255, 255, 255, 0.03);
+  background-color: #1b1611;
   border-color: rgba(255, 255, 255, 0.14);
 }
 
 .u-order-card .qty-btn {
-  color: #e2d8dd;
+  color: #d6d0c8;
 }
 
 .u-order-card .qty-value {
@@ -464,14 +480,14 @@
 
 .u-order-summary-box {
   margin-top: 4px;
-  background-color: rgba(220, 38, 38, 0.06);
-  border: 1px solid rgba(220, 38, 38, 0.28);
+  background-color: rgba(230, 185, 61, 0.06);
+  border: 1px solid rgba(230, 185, 61, 0.28);
   border-radius: 12px;
   padding: 14px 16px;
 }
 
 .u-order-summary-box .order-summary-line {
-  color: #c2b6bd;
+  color: #b5ada3;
 }
 
 .u-order-summary-box .order-summary-divider {
@@ -483,7 +499,7 @@
 }
 
 .u-order-summary-box .order-summary-total-price {
-  color: #e62e38;
+  color: #f0c44d;
 }
 
 .u-order-submit-btn {
@@ -492,8 +508,8 @@
   height: 48px;
   border: none;
   border-radius: 9999px;
-  background-color: #dc2626;
-  color: #ffffff;
+  background-color: #e6b93d;
+  color: #0a0907;
   font-size: 14px;
   font-weight: 700;
   display: flex;
@@ -505,27 +521,31 @@
 }
 
 .u-order-submit-btn:hover:not(:disabled) {
-  background-color: #b91c1c;
+  background-color: #cf9f24;
+}
+
+.u-order-card .order-cod-reassurance {
+  color: #22c55e;
 }
 
 .u-order-card .trust-indicators-wrap {
-  border-top-color: rgba(255, 255, 255, 0.1);
+  border-top-color: rgba(255, 255, 255, 0.08);
 }
 
 .u-order-card .trust-indicator-item,
 .u-order-card .trust-indicator-label {
-  color: #b5a7af;
+  color: #a8a095;
 }
 
 /* Section 6: Dual Contact Cards */
 .u-contact-section {
-  background-color: #1b0b15;
+  background-color: #0a0907;
   padding: 36px 16px 48px;
 }
 
 .u-contact-card {
-  background-color: rgba(255, 255, 255, 0.025);
-  border: 1px solid rgba(255, 255, 255, 0.08);
+  background-color: #120f0a;
+  border: 1px solid rgba(255, 255, 255, 0.07);
   border-radius: 16px;
   padding: 26px 20px 24px;
   text-align: center;
@@ -538,8 +558,8 @@
   width: 40px;
   height: 40px;
   border-radius: 9999px;
-  background-color: rgba(220, 38, 38, 0.16);
-  color: #e62e38;
+  background-color: rgba(230, 185, 61, 0.16);
+  color: #f0c44d;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -549,8 +569,8 @@
   width: 40px;
   height: 40px;
   border-radius: 9999px;
-  background-color: rgba(0, 217, 126, 0.14);
-  color: #00d97e;
+  background-color: rgba(34, 197, 94, 0.14);
+  color: #22c55e;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -560,21 +580,21 @@
   margin: 14px 0 0;
   font-size: 11.5px;
   font-weight: 600;
-  color: #ffffff;
+  color: #8b8378;
 }
 
 .u-contact-phone-gold {
   margin: 4px 0 0;
   font-size: 15px;
   font-weight: 700;
-  color: #e62e38;
+  color: #f0c44d;
 }
 
 .u-contact-phone-green {
   margin: 4px 0 0;
   font-size: 15px;
   font-weight: 700;
-  color: #00d97e;
+  color: #22c55e;
 }
 
 .u-contact-btn-yellow {
@@ -585,10 +605,15 @@
   gap: 5px;
   padding: 7px 18px;
   border-radius: 9999px;
-  background-color: #dc2626;
-  color: #ffffff;
+  background-color: #e6b93d;
+  color: #0a0907;
   font-size: 11px;
   font-weight: 700;
+  transition: background-color 0.15s ease;
+}
+
+.u-contact-btn-yellow:hover {
+  background-color: #cf9f24;
 }
 
 .u-contact-btn-green {
@@ -599,21 +624,27 @@
   gap: 5px;
   padding: 7px 18px;
   border-radius: 9999px;
-  background-color: #00d97e;
-  color: #052818;
+  background-color: #16a34a;
+  color: #ffffff;
   font-size: 11px;
   font-weight: 700;
 }
 
 /* Footer & Sticky Bar */
 .u-site-footer {
-  background-color: #1b0b15;
+  background-color: #0a0907;
   padding: 20px 16px 76px;
   text-align: center;
 }
 
 .u-site-footer .footer-text {
-  color: #9e9098;
+  color: #8b8378;
+}
+
+.ultrahot-page .back-to-top-btn {
+  background-color: #e6b93d;
+  color: #0a0907;
+  box-shadow: 0 4px 14px rgba(230, 185, 61, 0.35);
 }
 
 .u-sticky-bottom-bar {
@@ -621,7 +652,7 @@
   bottom: 0;
   left: 0;
   right: 0;
-  background-color: #14080f;
+  background-color: #0d0b08;
   border-top: 1px solid rgba(255, 255, 255, 0.08);
   padding: 6px 16px;
   z-index: 50;
@@ -630,7 +661,7 @@
 .u-sticky-action-light {
   height: 36px;
   border-radius: 8px;
-  background-color: #210e19;
+  background-color: #16120d;
   border: 1px solid rgba(255, 255, 255, 0.1);
   display: flex;
   flex-direction: column;
@@ -639,11 +670,31 @@
   gap: 1px;
   font-size: 9.5px;
   font-weight: 600;
-  color: #e62e38;
+  color: #f0c44d;
 }
 
 .u-sticky-action-whatsapp {
-  color: #00d97e;
+  color: #22c55e;
+}
+
+.u-sticky-action-order {
+  height: 36px;
+  border: none;
+  border-radius: 8px;
+  background-color: #e6b93d;
+  color: #0a0907;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.u-sticky-action-order:hover {
+  background-color: #cf9f24;
 }
 
 /* Responsive Ultra Hot */
@@ -679,13 +730,15 @@
   }
 
   .u-gallery-thumbs-row {
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     justify-content: center;
+    width: 100%;
   }
 
   .u-gallery-thumb-btn {
-    width: 56px;
-    height: 56px;
+    width: min(56px, calc((100% - 36px) / 5));
+    height: auto;
+    aspect-ratio: 1 / 1;
   }
 
   .u-hero-highlights {

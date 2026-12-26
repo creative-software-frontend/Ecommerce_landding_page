@@ -288,9 +288,9 @@ function ProductDetails() {
               />
             </div>
 
-            {/* 5 Clickable Thumbnails */}
-            <div className="grid grid-cols-5 gap-2.5 mt-3">
-              {galleryImages.slice(0, 5).map((imgSrc, idx) => {
+            {/* 4 Clickable Thumbnails */}
+            <div className="grid grid-cols-4 gap-2.5 mt-3">
+              {galleryImages.slice(0, 4).map((imgSrc, idx) => {
                 const isActive = idx === selectedImageIdx;
                 return (
                   <button

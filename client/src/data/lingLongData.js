@@ -1,7 +1,6 @@
 import img1 from '../assets/ling-long/ling-long-1.png';
 import img2 from '../assets/ling-long/ling-long-2.png';
 import img3 from '../assets/ling-long/ling-long-3.png';
-import img5 from '../assets/ling-long/ling-long-5.png';
 import promoBlurBg from '../assets/ling-long/promo-blur-bg.jpg';
 
 export const LING_LONG_PRODUCT = {
@@ -18,7 +17,6 @@ export const LING_LONG_PRODUCT = {
     img2,
     img3,
     '/Ling-Long Capsules.webp',
-    img5,
   ],
   promoBlurBg,
 };
@@ -90,6 +88,29 @@ export const PROMO_FEATURES = [
   'শক্তি ও স্ট্যামিনা বৃদ্ধি',
   'দীর্ঘস্থায়ী পারফরম্যান্স',
   'আত্মবিশ্বাস ফিরে পেতে সহায়ক',
+];
+
+export const WHY_CHOOSE_US = [
+  {
+    key: 'original',
+    title: '১০০% অরিজিনাল পণ্যের নিশ্চয়তা',
+    desc: 'সরাসরি নির্ভরযোগ্য উৎস থেকে সংগৃহীত আসল প্রোডাক্ট, নকল পণ্যের কোনো ঝুঁকি নেই।',
+  },
+  {
+    key: 'privacy',
+    title: 'সম্পূর্ণ গোপনীয় প্যাকেজিং',
+    desc: 'পার্সেলের গায়ে পণ্যের নাম বা সংবেদনশীল কোনো তথ্য লেখা থাকে না।',
+  },
+  {
+    key: 'cod',
+    title: 'সারা দেশে ক্যাশ অন ডেলিভারি',
+    desc: 'অগ্রিম টাকা ছাড়াই পণ্য হাতে পেয়ে দেখে মূল্য পরিশোধের সহজ সুবিধা।',
+  },
+  {
+    key: 'support',
+    title: 'দ্রুত ডেলিভারি ও সাপোর্ট',
+    desc: 'অর্ডার কনফার্ম করার পর দ্রুত ডেলিভারি এবং যেকোনো প্রয়োজনে ফোন ও হোয়াটসঅ্যাপে সাপোর্ট।',
+  },
 ];
 
 export const REVIEWS = [

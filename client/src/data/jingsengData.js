@@ -1,10 +1,3 @@
-import img2 from '../assets/jingseng/jingseng-2.png';
-import img3 from '../assets/jingseng/jingseng-3.png';
-import img4 from '../assets/jingseng/jingseng-4.png';
-import img5 from '../assets/jingseng/jingseng-5.png';
-import img6 from '../assets/jingseng/jingseng-6.png';
-import img7 from '../assets/jingseng/jingseng-7.png';
-
 export const JINGSENG_PRODUCT = {
   id: 'jingseng-plus',
   name: 'JINGSENG PLUS',
@@ -18,12 +11,9 @@ export const JINGSENG_PRODUCT = {
   whatsappNumber: '8801780212230',
   images: [
     '/jingseng-plus.webp',
-    img2,
-    img3,
-    img4,
-    img5,
-    img6,
-    img7,
+    '/images/jingseng/jingseng-2.webp',
+    '/images/jingseng/jingseng-3.webp',
+    '/images/jingseng/jingseng-4.webp',
   ],
 };
 
@@ -32,4 +22,45 @@ export const JINGSENG_HIGHLIGHTS = [
   { num: '02', text: 'গোল্ডেন ক্যাপসুল' },
   { num: '03', text: 'গোপন ডেলিভারি' },
   { num: '04', text: 'ক্যাশ অন ডেলিভারি' },
+];
+
+export const JINGSENG_FEATURES = [
+  {
+    key: 'herbal',
+    title: 'প্রিমিয়াম হারবাল ফর্মুলা',
+    desc: 'উন্নত মানের প্রাকৃতিক জিনসেং ও ভেষজ উপাদানের সমন্বয়ে তৈরি, যা প্রতিদিনের ক্লান্তি কাটাতে সহায়তা করে।',
+  },
+  {
+    key: 'energy',
+    title: 'দীর্ঘস্থায়ী শক্তি ও স্ট্যামিনা',
+    desc: 'শরীরে নতুন উদ্দীপনা, এনার্জি ও আত্মবিশ্বাস ফিরিয়ে এনে আপনাকে রাখে আরও প্রাণবন্ত ও কর্মক্ষম।',
+  },
+  {
+    key: 'capsule',
+    title: 'গোল্ডেন ক্যাপসুল ও সহজ ব্যবহার',
+    desc: 'আকর্ষণীয় ও মানসম্মত গোল্ডেন ক্যাপসুল প্যাকিং, যা নিয়মিত ব্যবহারের জন্য খুবই সহজ ও সুবিধাজনক।',
+  },
+  {
+    key: 'delivery',
+    title: 'গোপন ও ক্যাশ অন ডেলিভারি',
+    desc: 'প্যাকেজের বাইরে পণ্যের কোনো নাম লেখা থাকে না; সারা বাংলাদেশে পণ্য হাতে পেয়ে মূল্য পরিশোধের সুবিধা।',
+  },
+];
+
+export const JINGSENG_PROMO_TRUST = [
+  {
+    key: 'original',
+    title: '১০০% অরিজিনাল পণ্য',
+    desc: 'সরাসরি যাচাইকৃত উৎস থেকে সংগৃহীত প্রিমিয়াম JINGSENG PLUS।',
+  },
+  {
+    key: 'privacy',
+    title: 'সম্পূর্ণ গোপন প্যাকেজিং',
+    desc: 'পার্সেলের গায়ে পণ্যের নাম বা কোনো সংবেদনশীল তথ্য থাকে না।',
+  },
+  {
+    key: 'cod',
+    title: 'সারা দেশে ক্যাশ অন ডেলিভারি',
+    desc: 'অগ্রিম পেমেন্ট ছাড়াই পণ্য হাতে পেয়ে মূল্য পরিশোধের সুবিধা।',
+  },
 ];

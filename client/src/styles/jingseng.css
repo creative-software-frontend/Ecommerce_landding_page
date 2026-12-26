@@ -1,4 +1,4 @@
-/* JINGSENG PLUS Dark & Red Theme Styles (/products/jingseng-plus) */
+/* JINGSENG PLUS Dark & Golden Theme Styles (/products/jingseng-plus) */
 
 .jingseng-page {
   background-color: #0a0907;
@@ -7,9 +7,9 @@
   min-height: 100vh;
 }
 
-/* Section 1: Dark & Red Hero */
+/* Section 1: Dark & Golden Hero */
 .j-hero-section {
-  background: radial-gradient(circle at 28% 36%, #241010 0%, #150b0b 52%, #0c0a08 100%);
+  background: radial-gradient(circle at 28% 36%, #2b210d 0%, #161108 52%, #0c0a07 100%);
   padding: 46px 16px 56px;
 }
 
@@ -58,8 +58,8 @@
 }
 
 .j-gallery-thumb-btn--active {
-  border: 2px solid #dc2626;
-  box-shadow: 0 0 10px rgba(220, 38, 38, 0.35);
+  border: 2px solid #e6b93d;
+  box-shadow: 0 0 10px rgba(230, 185, 61, 0.35);
 }
 
 .j-hero-highlights {
@@ -72,7 +72,7 @@
 .j-hero-highlight-num {
   font-size: 11.5px;
   font-weight: 700;
-  color: #dc2626;
+  color: #f0c44d;
   line-height: 1;
 }
 
@@ -94,9 +94,9 @@
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  background-color: rgba(220, 38, 38, 0.14);
-  border: 1px solid rgba(220, 38, 38, 0.4);
-  color: #e62e38;
+  background-color: rgba(230, 185, 61, 0.14);
+  border: 1px solid rgba(230, 185, 61, 0.4);
+  color: #f0c44d;
   font-size: 11px;
   font-weight: 600;
   padding: 4px 13px;
@@ -150,7 +150,7 @@
 .j-price-current {
   font-size: 27px;
   font-weight: 800;
-  color: #e62e38;
+  color: #f0c44d;
   line-height: 1.1;
 }
 
@@ -182,8 +182,8 @@
   height: 36px;
   border: none;
   border-radius: 9999px;
-  background-color: #dc2626;
-  color: #ffffff;
+  background-color: #e6b93d;
+  color: #0a0907;
   font-size: 13px;
   font-weight: 700;
   cursor: pointer;
@@ -191,7 +191,7 @@
 }
 
 .j-gold-btn:hover {
-  background-color: #b91c1c;
+  background-color: #cf9f24;
 }
 
 .j-call-btn {
@@ -211,7 +211,7 @@
 }
 
 .j-call-btn:hover {
-  border-color: rgba(220, 38, 38, 0.7);
+  border-color: rgba(230, 185, 61, 0.7);
 }
 
 /* Shared Headings & Underlines */
@@ -246,7 +246,7 @@
 
 .j-heading-underline__left {
   width: 50%;
-  background-color: #dc2626;
+  background-color: #e6b93d;
 }
 
 .j-heading-underline__right {
@@ -258,12 +258,68 @@
 .j-why-section {
   background-color: #0a0907;
   min-height: 375px;
-  padding: 60px 16px;
+  padding: 60px 16px 64px;
+}
+
+.j-why-container {
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.j-features-grid {
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px 18px;
+}
+
+.j-feature-card {
+  background-color: #16120b;
+  border: 1px solid rgba(230, 185, 61, 0.22);
+  border-radius: 14px;
+  padding: 20px 22px;
+  display: flex;
+  align-items: flex-start;
+  gap: 14px;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.j-feature-card:hover {
+  border-color: rgba(230, 185, 61, 0.5);
+  background-color: #1a150d;
+}
+
+.j-feature-icon {
+  width: 36px;
+  height: 36px;
+  border-radius: 9999px;
+  background-color: rgba(230, 185, 61, 0.16);
+  color: #f0c44d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.j-feature-title {
+  margin: 0;
+  font-size: 14px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.35;
+}
+
+.j-feature-desc {
+  margin: 6px 0 0;
+  font-size: 12px;
+  line-height: 1.6;
+  color: #b5ada3;
 }
 
 /* Section 3: Special Offer */
 .j-special-offer-section {
-  background-color: #100b08;
+  background-color: #120e08;
   padding: 66px 16px;
 }
 
@@ -271,8 +327,8 @@
   max-width: 472px;
   margin: 0 auto;
   border-radius: 18px;
-  background-color: #16110b;
-  border: 1px solid rgba(220, 38, 38, 0.35);
+  background-color: #1a140b;
+  border: 1px solid rgba(230, 185, 61, 0.35);
   padding: 30px 28px 34px;
   text-align: center;
   display: flex;
@@ -284,8 +340,8 @@
   width: 38px;
   height: 38px;
   border-radius: 9999px;
-  background-color: rgba(220, 38, 38, 0.16);
-  color: #e62e38;
+  background-color: rgba(230, 185, 61, 0.16);
+  color: #f0c44d;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -319,7 +375,7 @@
 }
 
 .j-offer-price-label--gold {
-  color: #e62e38;
+  color: #f0c44d;
 }
 
 .j-offer-regular-val {
@@ -331,7 +387,7 @@
 .j-offer-sale-val {
   font-size: 26px;
   font-weight: 800;
-  color: #e62e38;
+  color: #f0c44d;
   line-height: 1.05;
 }
 
@@ -354,8 +410,8 @@
   height: 42px;
   border: none;
   border-radius: 9999px;
-  background-color: #dc2626;
-  color: #ffffff;
+  background-color: #e6b93d;
+  color: #0a0907;
   font-size: 13px;
   font-weight: 700;
   display: inline-flex;
@@ -366,17 +422,63 @@
 }
 
 .j-offer-cta-btn:hover {
-  background-color: #b91c1c;
+  background-color: #cf9f24;
 }
 
 /* Section 4: Remaining Promotional Section */
 .j-promo-band-section {
-  background-color: #1c1010;
+  background-color: #1f170b;
   min-height: 220px;
-  padding: 40px 16px;
+  padding: 52px 16px 56px;
+}
+
+.j-promo-band-container {
+  max-width: 780px;
+  margin: 0 auto;
+}
+
+.j-promo-trust-grid {
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+
+.j-promo-trust-card {
+  background-color: rgba(10, 9, 7, 0.55);
+  border: 1px solid rgba(230, 185, 61, 0.24);
+  border-radius: 14px;
+  padding: 20px 18px;
+  text-align: center;
   display: flex;
   flex-direction: column;
   align-items: center;
+}
+
+.j-promo-trust-icon {
+  width: 38px;
+  height: 38px;
+  border-radius: 9999px;
+  background-color: rgba(230, 185, 61, 0.16);
+  color: #f0c44d;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.j-promo-trust-title {
+  margin: 12px 0 0;
+  font-size: 13.5px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.35;
+}
+
+.j-promo-trust-desc {
+  margin: 6px 0 0;
+  font-size: 11.5px;
+  line-height: 1.55;
+  color: #b5ada3;
 }
 
 /* Section 5: Dark Order Form Overrides */
@@ -388,8 +490,8 @@
 .j-order-card {
   max-width: 503px;
   margin: 0 auto;
-  background-color: #15110c;
-  border: 1px solid rgba(220, 38, 38, 0.4);
+  background-color: #16120b;
+  border: 1px solid rgba(230, 185, 61, 0.4);
   border-radius: 22px;
   padding: 34px 30px 28px;
 }
@@ -398,8 +500,8 @@
   width: 44px;
   height: 44px;
   border-radius: 12px;
-  background-color: rgba(220, 38, 38, 0.16);
-  color: #e62e38;
+  background-color: rgba(230, 185, 61, 0.16);
+  color: #f0c44d;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -424,8 +526,8 @@
 
 .j-order-price-box {
   margin-top: 22px;
-  background-color: rgba(220, 38, 38, 0.06);
-  border: 1px solid rgba(220, 38, 38, 0.28);
+  background-color: rgba(230, 185, 61, 0.06);
+  border: 1px solid rgba(230, 185, 61, 0.28);
   border-radius: 12px;
   padding: 14px 16px;
 }
@@ -439,7 +541,7 @@
 .j-order-price-amount {
   font-size: 18px;
   font-weight: 800;
-  color: #e62e38;
+  color: #f0c44d;
 }
 
 .j-order-card .form-label {
@@ -466,7 +568,7 @@
 .j-order-card .form-input-pill:focus,
 .j-order-card .form-textarea:focus,
 .j-order-card .form-select-pill:focus {
-  border-color: #dc2626;
+  border-color: #e6b93d;
 }
 
 .j-order-card .qty-stepper {
@@ -488,8 +590,8 @@
 
 .j-order-summary-box {
   margin-top: 4px;
-  background-color: rgba(220, 38, 38, 0.06);
-  border: 1px solid rgba(220, 38, 38, 0.28);
+  background-color: rgba(230, 185, 61, 0.06);
+  border: 1px solid rgba(230, 185, 61, 0.28);
   border-radius: 12px;
   padding: 14px 16px;
 }
@@ -507,7 +609,7 @@
 }
 
 .j-order-summary-box .order-summary-total-price {
-  color: #e62e38;
+  color: #f0c44d;
 }
 
 .j-order-submit-btn {
@@ -516,8 +618,8 @@
   height: 48px;
   border: none;
   border-radius: 9999px;
-  background-color: #dc2626;
-  color: #ffffff;
+  background-color: #e6b93d;
+  color: #0a0907;
   font-size: 14px;
   font-weight: 700;
   display: flex;
@@ -528,7 +630,7 @@
 }
 
 .j-order-submit-btn:hover:not(:disabled) {
-  background-color: #b91c1c;
+  background-color: #cf9f24;
 }
 
 .j-order-card .trust-indicators-wrap {
@@ -546,8 +648,15 @@
   padding: 36px 16px 46px;
 }
 
+.j-contact-section .contact-grid {
+  grid-template-columns: 1fr;
+  max-width: 340px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
 .j-contact-card {
-  background-color: #120f0a;
+  background-color: #13100a;
   border: 1px solid rgba(255, 255, 255, 0.07);
   border-radius: 16px;
   padding: 26px 20px 24px;
@@ -561,8 +670,8 @@
   width: 40px;
   height: 40px;
   border-radius: 9999px;
-  background-color: rgba(220, 38, 38, 0.16);
-  color: #e62e38;
+  background-color: rgba(230, 185, 61, 0.16);
+  color: #f0c44d;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -578,7 +687,7 @@
   margin: 4px 0 0;
   font-size: 15px;
   font-weight: 700;
-  color: #e62e38;
+  color: #f0c44d;
 }
 
 .j-contact-call-btn {
@@ -589,11 +698,16 @@
   gap: 5px;
   padding: 6px 18px;
   border-radius: 9999px;
-  background-color: #dc2626;
-  border: 1px solid #dc2626;
-  color: #ffffff;
+  background-color: #e6b93d;
+  border: 1px solid #e6b93d;
+  color: #0a0907;
   font-size: 11px;
-  font-weight: 600;
+  font-weight: 700;
+}
+
+.j-contact-call-btn:hover {
+  background-color: #cf9f24;
+  border-color: #cf9f24;
 }
 
 /* Footer & Sticky Bar Overrides for JINGSENG */
@@ -605,6 +719,12 @@
 
 .j-site-footer .footer-text {
   color: #8b8378;
+}
+
+.jingseng-page .back-to-top-btn {
+  background-color: #e6b93d;
+  color: #0a0907;
+  box-shadow: 0 4px 14px rgba(230, 185, 61, 0.35);
 }
 
 .j-sticky-bottom-bar {
@@ -630,7 +750,7 @@
   gap: 1px;
   font-size: 9.5px;
   font-weight: 600;
-  color: #e62e38;
+  color: #f0c44d;
 }
 
 .j-sticky-action-whatsapp {
@@ -641,8 +761,8 @@
   height: 36px;
   border: none;
   border-radius: 8px;
-  background-color: #dc2626;
-  color: #ffffff;
+  background-color: #e6b93d;
+  color: #0a0907;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -650,6 +770,10 @@
   font-size: 12px;
   font-weight: 700;
   cursor: pointer;
+}
+
+.j-sticky-action-order:hover {
+  background-color: #cf9f24;
 }
 
 /* Responsive JINGSENG */
@@ -689,13 +813,14 @@
   }
 
   .j-gallery-thumbs-row {
-    flex-wrap: wrap;
+    flex-wrap: nowrap;
     justify-content: center;
   }
 
   .j-gallery-thumb-btn {
-    width: 56px;
-    height: 56px;
+    width: min(56px, calc((100% - 27px) / 4));
+    height: auto;
+    aspect-ratio: 1 / 1;
   }
 
   .j-hero-highlights {
@@ -728,8 +853,18 @@
   }
 
   .j-why-section {
-    min-height: 220px;
+    min-height: auto;
     padding: 48px 16px;
+  }
+
+  .j-features-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-top: 24px;
+  }
+
+  .j-feature-card {
+    padding: 16px 18px;
   }
 
   .j-special-offer-section {
@@ -737,8 +872,14 @@
   }
 
   .j-promo-band-section {
-    min-height: 160px;
-    padding: 36px 16px;
+    min-height: auto;
+    padding: 40px 16px;
+  }
+
+  .j-promo-trust-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+    margin-top: 22px;
   }
 
   .j-order-section {

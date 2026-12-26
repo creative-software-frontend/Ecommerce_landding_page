@@ -14,7 +14,7 @@ function ProductGallery({
 }) {
   const [selectedIdx, setSelectedIdx] = useState(0);
   const isJingseng = variant === 'jingseng';
-  const visibleImages = isJingseng ? images.slice(0, 7) : images.slice(0, 5);
+  const visibleImages = images.slice(0, 4);
   const activeImage = visibleImages[selectedIdx] || visibleImages[0];
 
   const renderThumbButton = (imgSrc, idx) => {
@@ -56,15 +56,8 @@ function ProductGallery({
           aria-label="Product image gallery"
         >
           <div className="j-gallery-thumbs-row">
-            {visibleImages.slice(0, 5).map((img, i) => renderThumbButton(img, i))}
+            {visibleImages.map((img, i) => renderThumbButton(img, i))}
           </div>
-          {visibleImages.length > 5 && (
-            <div className="j-gallery-thumbs-row">
-              {visibleImages
-                .slice(5, 7)
-                .map((img, i) => renderThumbButton(img, i + 5))}
-            </div>
-          )}
         </div>
       ) : (
         <div

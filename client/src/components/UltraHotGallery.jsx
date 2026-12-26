@@ -2,12 +2,12 @@ import { useState } from 'react';
 import { ULTRA_HOT_HIGHLIGHTS } from '../data/ultraHotData';
 
 /**
- * Left column of the Ultra Hot Capsules hero: main image, 5+1 thumbnail rows,
+ * Left column of the Ultra Hot Capsules hero: main image, single thumbnail row,
  * and 4 feature indicators underneath.
  */
 function UltraHotGallery({ images, productName }) {
   const [selectedIdx, setSelectedIdx] = useState(0);
-  const visibleImages = images.slice(0, 6);
+  const visibleImages = images.slice(0, 5);
   const activeImage = visibleImages[selectedIdx] || visibleImages[0];
 
   const renderThumbButton = (imgSrc, idx) => {
@@ -39,13 +39,8 @@ function UltraHotGallery({ images, productName }) {
 
       <div className="u-gallery-thumbs-grid" role="tablist" aria-label="Product image gallery">
         <div className="u-gallery-thumbs-row">
-          {visibleImages.slice(0, 5).map((img, i) => renderThumbButton(img, i))}
+          {visibleImages.map((img, i) => renderThumbButton(img, i))}
         </div>
-        {visibleImages.length > 5 && (
-          <div className="u-gallery-thumbs-row">
-            {visibleImages.slice(5, 6).map((img, i) => renderThumbButton(img, i + 5))}
-          </div>
-        )}
       </div>
 
       <div className="u-hero-highlights">
